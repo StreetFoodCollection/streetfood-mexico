@@ -1,0 +1,30 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:mayonnaise"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:sour_cream"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:elote_sauce",
+    "count": 2
+  },
+  "processing_ticks": 0,
+  "bowl": {
+    "action": "mix",
+    "packaged_remainders": {
+      "streetfood_core:mayonnaise": "minecraft:bowl",
+      "streetfood_core:sour_cream": "minecraft:bowl"
+    },
+    "output_vessel": "minecraft:bowl"
+  }
+}

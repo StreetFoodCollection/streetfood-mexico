@@ -1,0 +1,148 @@
+{
+  "variants": {
+    "facing=north,segment=0": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_0",
+      "y": 0
+    },
+    "facing=east,segment=0": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_0",
+      "y": 90
+    },
+    "facing=south,segment=0": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_0",
+      "y": 180
+    },
+    "facing=west,segment=0": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_0",
+      "y": 270
+    },
+    "facing=north,segment=1": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_0",
+      "y": 0
+    },
+    "facing=east,segment=1": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_0",
+      "y": 90
+    },
+    "facing=south,segment=1": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_0",
+      "y": 180
+    },
+    "facing=west,segment=1": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_0",
+      "y": 270
+    },
+    "facing=north,segment=2": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_0",
+      "y": 0
+    },
+    "facing=east,segment=2": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_0",
+      "y": 90
+    },
+    "facing=south,segment=2": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_0",
+      "y": 180
+    },
+    "facing=west,segment=2": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_0",
+      "y": 270
+    },
+    "facing=north,segment=3": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_1",
+      "y": 0
+    },
+    "facing=east,segment=3": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_1",
+      "y": 90
+    },
+    "facing=south,segment=3": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_1",
+      "y": 180
+    },
+    "facing=west,segment=3": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_1",
+      "y": 270
+    },
+    "facing=north,segment=4": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_1",
+      "y": 0
+    },
+    "facing=east,segment=4": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_1",
+      "y": 90
+    },
+    "facing=south,segment=4": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_1",
+      "y": 180
+    },
+    "facing=west,segment=4": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_1",
+      "y": 270
+    },
+    "facing=north,segment=5": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_1",
+      "y": 0
+    },
+    "facing=east,segment=5": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_1",
+      "y": 90
+    },
+    "facing=south,segment=5": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_1",
+      "y": 180
+    },
+    "facing=west,segment=5": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_1",
+      "y": 270
+    },
+    "facing=north,segment=6": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_2",
+      "y": 0
+    },
+    "facing=east,segment=6": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_2",
+      "y": 90
+    },
+    "facing=south,segment=6": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_2",
+      "y": 180
+    },
+    "facing=west,segment=6": {
+      "model": "streetfood_mexico:block/aguas_frescas_0_2",
+      "y": 270
+    },
+    "facing=north,segment=7": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_2",
+      "y": 0
+    },
+    "facing=east,segment=7": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_2",
+      "y": 90
+    },
+    "facing=south,segment=7": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_2",
+      "y": 180
+    },
+    "facing=west,segment=7": {
+      "model": "streetfood_mexico:block/aguas_frescas_1_2",
+      "y": 270
+    },
+    "facing=north,segment=8": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_2",
+      "y": 0
+    },
+    "facing=east,segment=8": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_2",
+      "y": 90
+    },
+    "facing=south,segment=8": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_2",
+      "y": 180
+    },
+    "facing=west,segment=8": {
+      "model": "streetfood_mexico:block/aguas_frescas_2_2",
+      "y": 270
+    }
+  }
+}

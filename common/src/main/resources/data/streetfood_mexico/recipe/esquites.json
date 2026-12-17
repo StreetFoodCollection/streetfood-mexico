@@ -1,0 +1,31 @@
+{
+  "type": "streetfood_mexico:esquites",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "streetfood_core:cooked_corn"
+    },
+    {
+      "item": "streetfood_core:mayonnaise"
+    },
+    {
+      "item": "streetfood_core:chili"
+    },
+    {
+      "item": "streetfood_core:lime"
+    },
+    {
+      "item": "streetfood_core:cilantro"
+    },
+    {
+      "item": "streetfood_core:fresh_cheese"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:esquites",
+    "count": 1
+  }
+}

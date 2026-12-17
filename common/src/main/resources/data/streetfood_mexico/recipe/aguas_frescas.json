@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "FTF",
+    "PPP"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:cyan_wool"
+    },
+    "B": {
+      "item": "minecraft:yellow_wool"
+    },
+    "F": {
+      "item": "minecraft:oak_fence"
+    },
+    "T": {
+      "item": "streetfood_mexico:mexican_token"
+    },
+    "P": {
+      "item": "minecraft:oak_planks"
+    }
+  },
+  "result": {
+    "id": "streetfood_mexico:aguas_frescas",
+    "count": 1
+  }
+}

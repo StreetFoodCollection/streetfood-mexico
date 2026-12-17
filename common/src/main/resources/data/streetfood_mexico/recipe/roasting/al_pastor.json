@@ -1,0 +1,14 @@
+{
+  "type": "streetfood_core:roasting",
+  "ingredient": {
+    "item": "streetfood_mexico:marinated_pork"
+  },
+  "input_count": 3,
+  "result": {
+    "id": "streetfood_mexico:sliced_al_pastor",
+    "count": 1
+  },
+  "portions": 3,
+  "cooking_time": 800,
+  "visual": "streetfood_mexico:al_pastor"
+}

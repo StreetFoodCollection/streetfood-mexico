@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "streetfood_core:corn_dough"
+    },
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "item": "streetfood_core:chili"
+    },
+    {
+      "item": "streetfood_core:corn_husk"
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:raw_tamale",
+    "count": 1
+  }
+}

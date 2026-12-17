@@ -1,0 +1,29 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_mexico:al_pastor_marinade"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:porkchop"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:marinated_pork",
+    "count": 3
+  },
+  "processing_ticks": 400,
+  "intermediate": false,
+  "bowl": {
+    "action": "marinate",
+    "packaged_remainders": {
+      "streetfood_mexico:al_pastor_marinade": "minecraft:bowl"
+    }
+  }
+}

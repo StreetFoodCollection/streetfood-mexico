@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "streetfood_mexico:fogon"
+  },
+  "result": {
+    "id": "streetfood_core:stove",
+    "count": 1
+  }
+}

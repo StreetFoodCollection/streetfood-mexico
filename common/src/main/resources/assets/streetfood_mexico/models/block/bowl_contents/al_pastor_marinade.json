@@ -1,0 +1,31 @@
+{
+  "textures": {
+    "food": "streetfood_mexico:item/al_pastor_marinade",
+    "particle": "streetfood_mexico:item/al_pastor_marinade"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        2.5,
+        4
+      ],
+      "to": [
+        12,
+        3.6,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#food"
+        }
+      }
+    }
+  ]
+}

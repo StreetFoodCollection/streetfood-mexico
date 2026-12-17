@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "streetfood_core:corn_tortilla"
+    },
+    {
+      "item": "streetfood_core:melting_cheese"
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:raw_quesadilla",
+    "count": 1
+  }
+}

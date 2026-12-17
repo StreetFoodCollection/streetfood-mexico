@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.streetfood.mexico.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["MexicanMenuPaintingMixin"],
+  "injectors": {"defaultRequire": 1}
+}

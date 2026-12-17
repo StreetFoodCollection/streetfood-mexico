@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "A",
+    "T"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "A": {
+      "item": "minecraft:painting"
+    },
+    "T": {
+      "item": "streetfood_mexico:mexican_token"
+    }
+  },
+  "result": {
+    "id": "streetfood_mexico:mexican_menu",
+    "count": 1
+  }
+}

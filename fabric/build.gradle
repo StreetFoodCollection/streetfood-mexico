@@ -1,0 +1,16 @@
+plugins { alias(libs.plugins.loom) }
+dependencies {
+    minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation(libs.fabric.loader)
+    modImplementation(libs.fabric.api)
+    modImplementation "com.streetfood.core:streetfood_core-fabric-1.21.1:${rootProject.core_version}"
+}
+loom {
+    mods { streetfood_mexico { sourceSet(sourceSets.main) } }
+    runs {
+        client { client(); runDir('run/client') }
+        server { server(); programArg('--nogui'); runDir('run/server') }
+    }
+}
+

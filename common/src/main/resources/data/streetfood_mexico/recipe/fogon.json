@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "streetfood_core:stove"
+    },
+    {
+      "item": "streetfood_mexico:mexican_token"
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:fogon",
+    "count": 1
+  }
+}

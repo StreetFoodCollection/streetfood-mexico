@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "streetfood_core:corn_tortilla"
+    },
+    {
+      "item": "streetfood_mexico:sliced_al_pastor"
+    },
+    {
+      "item": "streetfood_core:pineapple"
+    },
+    {
+      "item": "streetfood_core:onion"
+    },
+    {
+      "item": "streetfood_core:cilantro"
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:tacos_al_pastor",
+    "count": 1
+  }
+}

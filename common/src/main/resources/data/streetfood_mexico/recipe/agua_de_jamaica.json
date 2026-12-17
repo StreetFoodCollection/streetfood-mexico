@@ -1,0 +1,25 @@
+{
+  "type": "streetfood_core:cooking",
+  "action": "brew",
+  "water_mode": "ingredient",
+  "cooking_ticks": 200,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:hibiscus"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sugar"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:agua_de_jamaica",
+    "count": 2
+  },
+  "output_vessel": "minecraft:glass_bottle"
+}

@@ -1,0 +1,39 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:chili"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:garlic"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:onion"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:pineapple"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:al_pastor_marinade",
+    "count": 1
+  },
+  "processing_ticks": 0,
+  "intermediate": true,
+  "bowl": {
+    "action": "mix",
+    "output_vessel": "minecraft:bowl"
+  }
+}

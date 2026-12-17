@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "streetfood_mexico:molcajete"
+  },
+  "result": {
+    "id": "streetfood_core:mixing_bowl",
+    "count": 1
+  }
+}

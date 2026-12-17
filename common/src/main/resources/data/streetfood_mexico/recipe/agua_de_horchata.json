@@ -1,0 +1,36 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:rice"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:cinnamon_bark"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sugar"
+      },
+      "count": 1
+    },
+    {
+      "fluid": "minecraft:water",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:agua_de_horchata",
+    "count": 2
+  },
+  "processing_ticks": 200,
+  "bowl": {
+    "action": "blend",
+    "output_vessel": "minecraft:glass_bottle"
+  }
+}

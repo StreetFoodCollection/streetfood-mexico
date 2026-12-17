@@ -1,0 +1,21 @@
+{
+  "type": "streetfood_mexico:raw_elote",
+  "ingredients": [
+    {
+      "item": "streetfood_core:corn"
+    },
+    {
+      "item": "streetfood_mexico:elote_sauce"
+    },
+    {
+      "item": "streetfood_core:fresh_cheese"
+    },
+    {
+      "item": "streetfood_core:lime"
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:raw_elote",
+    "count": 1
+  }
+}

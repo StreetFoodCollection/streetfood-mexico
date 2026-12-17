@@ -1,0 +1,36 @@
+plugins {
+    id 'base'
+    alias(libs.plugins.moddev) apply false
+    alias(libs.plugins.loom) apply false
+}
+subprojects {
+    apply plugin: 'java-library'
+    group = 'com.streetfood.mexico'
+    version = rootProject.mod_version
+    base.archivesName = "streetfood_mexico-${project.name}-1.21.1"
+    java { toolchain.languageVersion = JavaLanguageVersion.of(21); withSourcesJar() }
+    repositories {
+        mavenLocal { content { includeGroup 'com.streetfood.core' } }
+    }
+    sourceSets.main.resources.srcDir(rootProject.file('common/src/main/resources'))
+    sourceSets.main.java.srcDir(rootProject.file("common/src/main/java"))
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+    tasks.withType(Jar).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+        duplicatesStrategy = DuplicatesStrategy.FAIL
+        from(rootProject.files('LICENSE.md', 'THIRD_PARTY_NOTICES.md', 'TEMPLATE_LICENSE.txt'))
+    }
+    tasks.named('processResources') {
+        inputs.property('version', project.version)
+        filesMatching(['fabric.mod.json', 'META-INF/neoforge.mods.toml']) { expand(version: project.version) }
+    }
+}
+tasks.named('build') { dependsOn(':fabric:build', ':neoforge:build') }
+tasks.named('clean') { dependsOn(':fabric:clean', ':neoforge:clean') }
+
+subprojects {
+    tasks.withType(JavaExec).configureEach {
+        if (name == 'runServer') { standardInput = System.in }
+    }
+}

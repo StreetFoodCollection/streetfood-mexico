@@ -1,0 +1,529 @@
+{
+  "variants": {
+    "axis=x,span=1,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=z,span=1,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=x,span=1,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=z,span=1,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=x,span=1,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=z,span=1,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=x,span=2,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_2_0_0"
+    },
+    "axis=z,span=2,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_2_0_0",
+      "y": 90
+    },
+    "axis=x,span=2,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_2_0_1"
+    },
+    "axis=z,span=2,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_2_0_1",
+      "y": 90
+    },
+    "axis=x,span=2,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_2_0_2"
+    },
+    "axis=z,span=2,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_2_0_2",
+      "y": 90
+    },
+    "axis=x,span=2,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_2_1_0"
+    },
+    "axis=z,span=2,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_2_1_0",
+      "y": 90
+    },
+    "axis=x,span=2,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_2_1_1"
+    },
+    "axis=z,span=2,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_2_1_1",
+      "y": 90
+    },
+    "axis=x,span=2,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_2_1_2"
+    },
+    "axis=z,span=2,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_2_1_2",
+      "y": 90
+    },
+    "axis=x,span=3,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_3_0_0"
+    },
+    "axis=z,span=3,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_3_0_0",
+      "y": 90
+    },
+    "axis=x,span=3,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_3_0_1"
+    },
+    "axis=z,span=3,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_3_0_1",
+      "y": 90
+    },
+    "axis=x,span=3,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_3_0_2"
+    },
+    "axis=z,span=3,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_3_0_2",
+      "y": 90
+    },
+    "axis=x,span=3,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_3_1_0"
+    },
+    "axis=z,span=3,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_3_1_0",
+      "y": 90
+    },
+    "axis=x,span=3,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_3_1_1"
+    },
+    "axis=z,span=3,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_3_1_1",
+      "y": 90
+    },
+    "axis=x,span=3,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_3_1_2"
+    },
+    "axis=z,span=3,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_3_1_2",
+      "y": 90
+    },
+    "axis=x,span=3,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_3_2_0"
+    },
+    "axis=z,span=3,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_3_2_0",
+      "y": 90
+    },
+    "axis=x,span=3,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_3_2_1"
+    },
+    "axis=z,span=3,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_3_2_1",
+      "y": 90
+    },
+    "axis=x,span=3,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_3_2_2"
+    },
+    "axis=z,span=3,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_3_2_2",
+      "y": 90
+    },
+    "axis=x,span=4,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_0_0"
+    },
+    "axis=z,span=4,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_0_0",
+      "y": 90
+    },
+    "axis=x,span=4,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_0_1"
+    },
+    "axis=z,span=4,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_0_1",
+      "y": 90
+    },
+    "axis=x,span=4,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_0_2"
+    },
+    "axis=z,span=4,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_0_2",
+      "y": 90
+    },
+    "axis=x,span=4,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_1_0"
+    },
+    "axis=z,span=4,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_1_0",
+      "y": 90
+    },
+    "axis=x,span=4,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_1_1"
+    },
+    "axis=z,span=4,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_1_1",
+      "y": 90
+    },
+    "axis=x,span=4,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_1_2"
+    },
+    "axis=z,span=4,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_1_2",
+      "y": 90
+    },
+    "axis=x,span=4,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_2_0"
+    },
+    "axis=z,span=4,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_2_0",
+      "y": 90
+    },
+    "axis=x,span=4,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_2_1"
+    },
+    "axis=z,span=4,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_2_1",
+      "y": 90
+    },
+    "axis=x,span=4,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_2_2"
+    },
+    "axis=z,span=4,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_2_2",
+      "y": 90
+    },
+    "axis=x,span=4,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_3_0"
+    },
+    "axis=z,span=4,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_4_3_0",
+      "y": 90
+    },
+    "axis=x,span=4,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_3_1"
+    },
+    "axis=z,span=4,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_4_3_1",
+      "y": 90
+    },
+    "axis=x,span=4,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_3_2"
+    },
+    "axis=z,span=4,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_4_3_2",
+      "y": 90
+    },
+    "axis=x,span=5,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_0_0"
+    },
+    "axis=z,span=5,index=0,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_0_0",
+      "y": 90
+    },
+    "axis=x,span=5,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_0_1"
+    },
+    "axis=z,span=5,index=0,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_0_1",
+      "y": 90
+    },
+    "axis=x,span=5,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_0_2"
+    },
+    "axis=z,span=5,index=0,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_0_2",
+      "y": 90
+    },
+    "axis=x,span=5,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_1_0"
+    },
+    "axis=z,span=5,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_1_0",
+      "y": 90
+    },
+    "axis=x,span=5,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_1_1"
+    },
+    "axis=z,span=5,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_1_1",
+      "y": 90
+    },
+    "axis=x,span=5,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_1_2"
+    },
+    "axis=z,span=5,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_1_2",
+      "y": 90
+    },
+    "axis=x,span=5,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_2_0"
+    },
+    "axis=z,span=5,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_2_0",
+      "y": 90
+    },
+    "axis=x,span=5,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_2_1"
+    },
+    "axis=z,span=5,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_2_1",
+      "y": 90
+    },
+    "axis=x,span=5,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_2_2"
+    },
+    "axis=z,span=5,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_2_2",
+      "y": 90
+    },
+    "axis=x,span=5,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_3_0"
+    },
+    "axis=z,span=5,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_3_0",
+      "y": 90
+    },
+    "axis=x,span=5,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_3_1"
+    },
+    "axis=z,span=5,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_3_1",
+      "y": 90
+    },
+    "axis=x,span=5,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_3_2"
+    },
+    "axis=z,span=5,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_3_2",
+      "y": 90
+    },
+    "axis=x,span=5,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_4_0"
+    },
+    "axis=z,span=5,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_5_4_0",
+      "y": 90
+    },
+    "axis=x,span=5,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_4_1"
+    },
+    "axis=z,span=5,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_5_4_1",
+      "y": 90
+    },
+    "axis=x,span=5,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_4_2"
+    },
+    "axis=z,span=5,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_5_4_2",
+      "y": 90
+    },
+    "axis=x,span=1,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=1,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=1,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=1,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=1,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=1,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=1,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=1,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=1,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=1,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=1,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=1,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=2,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=2,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=2,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=2,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=2,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=2,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=2,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=2,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=2,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=3,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=3,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=3,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=3,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=3,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=3,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=x,span=4,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0"
+    },
+    "axis=x,span=4,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1"
+    },
+    "axis=x,span=4,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2"
+    },
+    "axis=z,span=1,index=1,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=1,index=1,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=1,index=1,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=1,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=1,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=1,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=1,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=1,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=1,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=1,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=1,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=1,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=2,index=2,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=2,index=2,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=2,index=2,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=2,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=2,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=2,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=2,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=2,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=2,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=3,index=3,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=3,index=3,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=3,index=3,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=3,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=3,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=3,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    },
+    "axis=z,span=4,index=4,phase=0": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_0",
+      "y": 90
+    },
+    "axis=z,span=4,index=4,phase=1": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_1",
+      "y": 90
+    },
+    "axis=z,span=4,index=4,phase=2": {
+      "model": "streetfood_mexico:block/papel_picado_1_0_2",
+      "y": 90
+    }
+  }
+}

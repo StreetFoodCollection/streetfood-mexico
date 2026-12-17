@@ -1,0 +1,11 @@
+{
+  "type": "streetfood_core:grilling",
+  "ingredient": {
+    "item": "streetfood_mexico:raw_elote"
+  },
+  "result": {
+    "id": "streetfood_mexico:elote",
+    "count": 1
+  },
+  "cooking_ticks": 800
+}

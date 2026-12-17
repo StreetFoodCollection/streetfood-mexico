@@ -1,0 +1,11 @@
+{
+  "type": "streetfood_core:frying",
+  "ingredient": {
+    "item": "streetfood_mexico:raw_quesadilla"
+  },
+  "result": {
+    "id": "streetfood_mexico:quesadilla",
+    "count": 1
+  },
+  "cooking_ticks": 300
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "streetfood_mexico",
+  "version": "${version}",
+  "name": "StreetFood: Mexico",
+  "icon": "assets/streetfood_mexico/textures/item/tacos_al_pastor.png",
+  "authors": ["PumpkinSmashStudio"],
+  "description": "Cook authentic Mexican-inspired street food, prepare refreshing drinks and build colorful food stalls with this StreetFood Collection addon.",
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "mixins": ["streetfood_mexico.decorations.mixins.json"],
+  "entrypoints": {
+    "client": ["com.streetfood.mexico.fabric.MexicoFabricClient"],
+    "main": [
+      "com.streetfood.mexico.fabric.StreetFoodMexicoFabric"
+    ]
+  },
+  "depends": {
+    "streetfood_core": ">=1.0.0 <1.1.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.19.2",
+    "fabric-api": ">=0.116.11+1.21.1"
+  }
+}

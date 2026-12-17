@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "items": {
+    "streetfood_mexico:agua_de_jamaica": "streetfood_mexico:textures/item/agua_de_jamaica_uncontained.png",
+    "streetfood_mexico:al_pastor_marinade": "streetfood_mexico:textures/item/al_pastor_marinade_uncontained.png",
+    "streetfood_mexico:elote_sauce": "streetfood_mexico:textures/item/elote_sauce_uncontained.png",
+    "streetfood_mexico:agua_de_horchata": "streetfood_mexico:textures/item/agua_de_horchata_uncontained.png"
+  }
+}

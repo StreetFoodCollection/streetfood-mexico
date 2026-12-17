@@ -1,0 +1,18 @@
+{
+  "type": "streetfood_core:cooking",
+  "action": "steam",
+  "water_mode": "steam",
+  "cooking_ticks": 800,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_mexico:raw_tamale"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_mexico:tamale",
+    "count": 1
+  }
+}

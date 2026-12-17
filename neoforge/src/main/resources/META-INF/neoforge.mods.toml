@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="streetfood_mexico"
+version="${version}"
+displayName="StreetFood: Mexico"
+logoFile="assets/streetfood_mexico/textures/item/tacos_al_pastor.png"
+authors="PumpkinSmashStudio"
+description="Cook authentic Mexican-inspired street food, prepare refreshing drinks and build colorful food stalls with this StreetFood Collection addon."
+[[dependencies.streetfood_mexico]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.streetfood_mexico]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.streetfood_mexico]]
+modId="streetfood_core"
+type="required"
+versionRange="[1.0.0,1.1.0)"
+ordering="AFTER"
+side="BOTH"
+
+[features.streetfood_mexico]
+javaVersion="[21,)"
+
+[[mixins]]
+config="streetfood_mexico.decorations.mixins.json"

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "FTF",
+    "PPP"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:red_wool"
+    },
+    "B": {
+      "item": "minecraft:white_wool"
+    },
+    "F": {
+      "item": "minecraft:oak_fence"
+    },
+    "T": {
+      "item": "streetfood_mexico:mexican_token"
+    },
+    "P": {
+      "item": "minecraft:oak_planks"
+    }
+  },
+  "result": {
+    "id": "streetfood_mexico:taqueria",
+    "count": 1
+  }
+}

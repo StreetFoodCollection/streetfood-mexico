@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "streetfood_mexico:block/mexican_token_wall",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "streetfood_mexico:block/mexican_token_wall",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "streetfood_mexico:block/mexican_token_wall",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "streetfood_mexico:block/mexican_token_wall",
+      "y": 270
+    }
+  }
+}
