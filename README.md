@@ -20,7 +20,7 @@ Prepare tradition-inspired street food, serve refreshing drinks and create a col
 
 **[Official wiki](https://streetfood-wiki.pages.dev/)** ([Polski](https://streetfood-wiki.pages.dev/pl/)) — the complete guide to items, recipes, cooking mechanics and regional content.
 
-**CurseForge · Modrinth** — version 1.0.0 is in final release preparation. Download links will be added when available.
+**[CurseForge](https://www.curseforge.com/minecraft/mc-mods/streetfood-mexico)** — version 1.0.0 is available; version 1.1.0 is in preparation.
 
 ## Installation
 
@@ -32,6 +32,12 @@ Use Minecraft Java Edition 1.21.1 and Java 21. Choose one loader for the entire 
 | NeoForge | 21.1.266 |
 
 Install both Mexico 1.0.0 and Core 1.0.0 for the same loader. Mexico requires Core 1.0.x. Remove older copies first. For multiplayer, use matching versions on server and clients.
+
+## Also in the collection
+
+<table>
+<tr><td width="28%"><img src="https://raw.githubusercontent.com/StreetFoodCollection/.github/main/profile/presentation/poland-logo.png" alt="StreetFood: Poland" width="180"></td><td><h3>StreetFood: Poland</h3>Explore another regional expansion using the same shared Core: five Polish dishes, two drinks and PRL-inspired market stands.<br><strong>1.0.0 — in final release preparation</strong></td></tr>
+</table>
 
 ## Collection & license
 
